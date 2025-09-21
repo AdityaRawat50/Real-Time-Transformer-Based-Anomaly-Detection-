@@ -1,0 +1,7 @@
+Anomaly Type	
+❌ Failed login attempts	---------- Failed password for root
+🚫 Invalid users or IPs------------	Invalid user guest from 10.0.0.3
+🧨 Unusual command execution-----------	Segfault in sshd
+🔁 Repeated actions----------	Authentication failure x10
+🕐 Odd sequence of events----------	Login → Error → Logout instantly
+📶 Remote root access attempts	--------------session opened for user root from unknown IP

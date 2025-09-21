@@ -1,0 +1,10 @@
+{
+    "Accepted password for": 1,
+    "Failed password for": 2,
+    "Connection closed by": 3,
+    "session opened for user": 4,
+    "session closed for user": 5,
+    "Invalid user": 6,
+    "error": 7,
+    "warning": 8
+}
